@@ -1,0 +1,98 @@
+{
+  "project": "plant_reliability_cad_v1",
+  "annotated_dxf": "output/plant_v1_annotated.dxf",
+  "total_expected_downtime_hr_yr": 68.1,
+  "cost_summary_kes": {
+    "pm_cost_kes": 863785.7,
+    "cm_cost_kes": 924000.0,
+    "downtime_loss_kes": 2213250.0,
+    "spare_cost_kes": 214534.3,
+    "total_annual_cost_kes": 4215570.0
+  },
+  "assets": [
+    {
+      "asset_id": "COMP-01",
+      "name": "Air Compressor A",
+      "zone": "BAY-1",
+      "lambda_yr": 1.8,
+      "mttr_hr": 6.5,
+      "expected_downtime_hr_yr": 11.7,
+      "access_mult": 1.0,
+      "pm_cost_kes": 124285.71,
+      "cm_cost_kes": 158400.0,
+      "downtime_loss_kes": 380250.0,
+      "spare_cost_kes": 33922.29,
+      "annual_asset_cost_kes": 696858.0
+    },
+    {
+      "asset_id": "COMP-02",
+      "name": "Air Compressor B",
+      "zone": "BAY-1",
+      "lambda_yr": 1.6,
+      "mttr_hr": 6.0,
+      "expected_downtime_hr_yr": 9.6,
+      "access_mult": 1.0,
+      "pm_cost_kes": 124285.71,
+      "cm_cost_kes": 140800.0,
+      "downtime_loss_kes": 312000.0,
+      "spare_cost_kes": 31810.29,
+      "annual_asset_cost_kes": 608896.0
+    },
+    {
+      "asset_id": "PUMP-01",
+      "name": "Process Feed Pump 1",
+      "zone": "BAY-1",
+      "lambda_yr": 2.4,
+      "mttr_hr": 4.5,
+      "expected_downtime_hr_yr": 10.8,
+      "access_mult": 1.0,
+      "pm_cost_kes": 93214.29,
+      "cm_cost_kes": 211200.0,
+      "downtime_loss_kes": 351000.0,
+      "spare_cost_kes": 36529.71,
+      "annual_asset_cost_kes": 691944.0
+    },
+    {
+      "asset_id": "CHIL-01",
+      "name": "Chiller Unit 1",
+      "zone": "BAY-2",
+      "lambda_yr": 1.2,
+      "mttr_hr": 9.0,
+      "expected_downtime_hr_yr": 10.8,
+      "access_mult": 1.0,
+      "pm_cost_kes": 198857.14,
+      "cm_cost_kes": 105600.0,
+      "downtime_loss_kes": 351000.0,
+      "spare_cost_kes": 36534.86,
+      "annual_asset_cost_kes": 691992.0
+    },
+    {
+      "asset_id": "BOIL-01",
+      "name": "Steam Boiler 1",
+      "zone": "BAY-2",
+      "lambda_yr": 1.4,
+      "mttr_hr": 10.5,
+      "expected_downtime_hr_yr": 14.7,
+      "access_mult": 1.0,
+      "pm_cost_kes": 198857.14,
+      "cm_cost_kes": 123200.0,
+      "downtime_loss_kes": 477750.0,
+      "spare_cost_kes": 38646.86,
+      "annual_asset_cost_kes": 838454.0
+    },
+    {
+      "asset_id": "PUMP-02",
+      "name": "Cooling Return Pump 2",
+      "zone": "BAY-2",
+      "lambda_yr": 2.1,
+      "mttr_hr": 5.0,
+      "expected_downtime_hr_yr": 10.5,
+      "access_mult": 1.0,
+      "pm_cost_kes": 124285.71,
+      "cm_cost_kes": 184800.0,
+      "downtime_loss_kes": 341250.0,
+      "spare_cost_kes": 37090.29,
+      "annual_asset_cost_kes": 687426.0
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "trials": 5000,
+  "base_annual_cost_kes": 4215570.0,
+  "mean_annual_cost_kes": 4219553.2,
+  "var_95_kes": 5116341.27,
+  "cvar_95_kes": 5385626.96
+}
